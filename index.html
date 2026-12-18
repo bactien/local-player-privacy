@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách quyền riêng tư — Local Player: Nhạc & Video</title><style>body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:760px;margin:0 auto;padding:24px 20px 64px;line-height:1.65;color:#1a1a1a}h1{font-size:1.6rem;line-height:1.3}h2{font-size:1.15rem;margin-top:1.8em}.meta{color:#555}code{background:#f0f0f0;padding:1px 5px;border-radius:4px;font-size:.92em}nav{margin-bottom:24px}nav a{color:#0b57d0;text-decoration:none}@media(prefers-color-scheme:dark){body{background:#121212;color:#e6e6e6}.meta{color:#aaa}code{background:#2a2a2a}nav a{color:#8ab4f8}}</style></head>
+<body><nav><a href="en/">English</a></nav>
+<h1>Chính sách quyền riêng tư — Local Player: Nhạc &amp; Video</h1>
+<p class="meta"><em>Cập nhật lần cuối: 18/12/2026 · Áp dụng cho ứng dụng Android &quot;Local Player: Nhạc &amp; Video&quot; (package <code>com.bactien.localplayer</code>), phiên bản 2.0.0-rc trở đi.</em></p>
+<h2>1. Tóm tắt</h2>
+<p>Local Player là trình phát nhạc và video <strong>trên máy</strong> (offline). Ứng dụng <strong>không thu thập, không lưu trữ trên máy chủ và không chia sẻ</strong> dữ liệu cá nhân của bạn. Không có tài khoản, không quảng cáo, không công cụ phân tích (analytics), không SDK theo dõi. Ngoại lệ duy nhất là truy vấn tìm lời bài hát do bạn chủ động bấm (mục 4) và giao dịch mua Pro qua Google Play (mục 5).</p>
+<h2>2. Dữ liệu lưu trên thiết bị của bạn</h2>
+<p>Để hoạt động, ứng dụng lưu các dữ liệu sau <strong>chỉ trên thiết bị</strong> của bạn (cơ sở dữ liệu và bộ nhớ cài đặt của app):</p>
+<ul>
+<li>Danh sách yêu thích (nhạc/video bạn đánh dấu).</li>
+<li>Playlist bạn tạo; lịch sử nghe gần đây / nghe nhiều nhất; vị trí phát của bài dài để phát tiếp.</li>
+<li>Hàng đợi phát, chế độ repeat/shuffle, hẹn giờ tắt, lựa chọn sắp xếp thư viện, cài đặt equalizer/tốc độ phát/chuyển bài mượt.</li>
+<li>Lời bài hát bạn tự chèn, nhập từ file .lrc, hoặc lưu sau khi tìm trực tuyến.</li>
+<li>Trạng thái quyền Pro (entitlement) sau khi mua — chỉ là cờ mở khoá lưu trên máy, đồng bộ lại từ Google Play khi cần khôi phục mua hàng.</li>
+</ul>
+<p>Các dữ liệu này không được gửi đi đâu (trừ các trường hợp ở mục 4 và 5). Nhà phát hành không có máy chủ nhận dữ liệu này và không thể truy cập chúng.</p>
+<h2>3. Quyền truy cập thiết bị</h2>
+<ul>
+<li><strong>Nhạc và video trên máy</strong> (<code>READ_MEDIA_AUDIO</code>, <code>READ_MEDIA_VIDEO</code>, và trên Android 14+ <code>READ_MEDIA_VISUAL_USER_SELECTED</code> nếu bạn chỉ chọn một số video; Android 12 trở xuống dùng <code>READ_EXTERNAL_STORAGE</code>): chỉ để liệt kê và phát file nhạc/video của bạn. Ứng dụng không sao chép hay tải các file này lên bất kỳ đâu.</li>
+<li><strong>Thông báo</strong> (<code>POST_NOTIFICATIONS</code>): để hiện điều khiển phát nhạc/video (phát/tạm dừng/chuyển bài) khi app chạy nền.</li>
+<li><strong>Dịch vụ nền phát media</strong> (<code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>): để nhạc tiếp tục phát khi tắt màn hình hoặc chuyển app, kể cả qua Android Auto và widget màn hình chính.</li>
+</ul>
+<h2>4. Kết nối mạng: tìm lời bài hát (tùy chọn)</h2>
+<p>Ứng dụng có quyền <code>INTERNET</code> nhưng <strong>chỉ dùng khi bạn chủ động bấm nút &quot;Tìm lời&quot;</strong> trong màn hình lời bài hát. Khi đó ứng dụng gửi <strong>tên bài hát và tên nghệ sĩ</strong> (lấy từ thông tin file nhạc của bạn) tới dịch vụ lời bài hát công khai <strong>LRCLIB</strong> (lrclib.net) qua HTTPS để tìm lời tương ứng. Ngoài hai thông tin đó, ứng dụng không gửi file nhạc, không gửi định danh thiết bị/tài khoản (ứng dụng không có tài khoản). LRCLIB xử lý yêu cầu theo chính sách của họ; như mọi kết nối internet, máy chủ của họ có thể ghi nhận địa chỉ IP của kết nối theo cách vận hành thông thường của máy chủ web.</p>
+<p>Nếu bạn không bao giờ bấm &quot;Tìm lời&quot;, ứng dụng không thực hiện kết nối mạng nào cho mục đích này. Lời bài hát tìm được chỉ được lưu trên máy của bạn sau khi bạn xem trước và xác nhận lưu.</p>
+<h2>5. Mua Pro qua Google Play (Play Billing)</h2>
+<p>Tính năng Pro là sản phẩm mua một lần (<code>pro_lifetime</code>) bán qua <strong>Google Play Billing</strong>. Toàn bộ giao dịch thanh toán do <strong>Google Play xử lý</strong>: ứng dụng <strong>không nhận, không thấy và không lưu thông tin thẻ hay phương thức thanh toán</strong> của bạn. Google xử lý dữ liệu thanh toán theo chính sách quyền riêng tư của Google.</p>
+<p>Ứng dụng chỉ nhận từ Google Play xác nhận giao dịch thành công để mở khoá Pro, và lưu trạng thái quyền Pro (entitlement) trên thiết bị của bạn. Khi bạn cài lại app hoặc đổi máy, quyền Pro được khôi phục từ lịch sử mua hàng gắn với tài khoản Google Play của bạn. Trong giai đoạn beta (bản rc), tính năng Pro được mở miễn phí và không có giao dịch nào diễn ra.</p>
+<h2>6. Chia sẻ dữ liệu</h2>
+<p>Ứng dụng không bán, không cho thuê và không chia sẻ dữ liệu của bạn với bên thứ ba, ngoại trừ: (a) gửi tên bài + nghệ sĩ tới LRCLIB khi bạn bấm &quot;Tìm lời&quot; (mục 4); (b) giao dịch mua Pro do Google Play xử lý (mục 5). Ứng dụng không tích hợp SDK quảng cáo, analytics hay mạng xã hội.</p>
+<h2>7. Trẻ em</h2>
+<p>Ứng dụng không hướng tới trẻ em và không thu thập dữ liệu của bất kỳ người dùng nào, bao gồm trẻ em.</p>
+<h2>8. Xoá dữ liệu</h2>
+<p>Toàn bộ dữ liệu của ứng dụng nằm trên thiết bị của bạn. Bạn có thể xoá bất cứ lúc nào bằng cách:</p>
+<ul>
+<li>Vào <strong>Cài đặt → Ứng dụng → Local Player → Bộ nhớ → Xoá dữ liệu</strong>, hoặc</li>
+<li><strong>Gỡ cài đặt</strong> ứng dụng.</li>
+</ul>
+<p>Việc này xoá yêu thích, playlist, lịch sử nghe, vị trí phát và lời bài hát đã lưu. File nhạc/video gốc của bạn không bị ảnh hưởng. Quyền Pro đã mua vẫn gắn với tài khoản Google Play của bạn và khôi phục được khi cài lại.</p>
+<h2>9. Liên hệ</h2>
+<p>Mọi câu hỏi về quyền riêng tư, vui lòng liên hệ: <strong>bac2tien@gmail.com</strong></p>
+<h2>10. Thay đổi chính sách</h2>
+<p>Nếu chính sách này thay đổi (ví dụ khi ứng dụng thêm tính năng mới), bản cập nhật sẽ được đăng tại cùng URL công khai của chính sách này kèm ngày cập nhật mới. Thay đổi quan trọng về cách xử lý dữ liệu sẽ được nêu rõ trong ghi chú phát hành của phiên bản tương ứng.</p>
+</body></html>
