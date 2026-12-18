@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Local Player: Music & Video</title><style>body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:760px;margin:0 auto;padding:24px 20px 64px;line-height:1.65;color:#1a1a1a}h1{font-size:1.6rem;line-height:1.3}h2{font-size:1.15rem;margin-top:1.8em}.meta{color:#555}code{background:#f0f0f0;padding:1px 5px;border-radius:4px;font-size:.92em}nav{margin-bottom:24px}nav a{color:#0b57d0;text-decoration:none}@media(prefers-color-scheme:dark){body{background:#121212;color:#e6e6e6}.meta{color:#aaa}code{background:#2a2a2a}nav a{color:#8ab4f8}}</style></head>
+<body><nav><a href="../">Tiếng Việt</a></nav>
+<h1>Privacy Policy — Local Player: Music &amp; Video</h1>
+<p class="meta"><em>Last updated: December 18, 2026 · Applies to the Android app &quot;Local Player: Music &amp; Video&quot; (package <code>com.bactien.localplayer</code>), version 2.0.0-rc and later.</em></p>
+<h2>1. Summary</h2>
+<p>Local Player is an <strong>on-device (offline)</strong> music and video player. The app <strong>does not collect, store on any server, or share</strong> your personal data. There are no accounts, no ads, no analytics, and no tracking SDKs. The only exceptions are the lyrics search you explicitly trigger (section 4) and Pro purchases processed by Google Play (section 5).</p>
+<h2>2. Data stored on your device</h2>
+<p>To work, the app stores the following <strong>only on your device</strong> (in the app&#x27;s database and settings storage):</p>
+<ul>
+<li>Your favorites (music/video you mark).</li>
+<li>Playlists you create; recently played / most played history; playback position of long tracks for resuming.</li>
+<li>Playback queue, repeat/shuffle modes, sleep timer, library sort preferences, equalizer/playback-speed/crossfade settings.</li>
+<li>Lyrics you paste, import from .lrc files, or save after an online search.</li>
+<li>Your Pro entitlement status after purchase — just an unlock flag stored on the device, re-synced from Google Play when restoring purchases.</li>
+</ul>
+<p>This data is not sent anywhere (except the cases in sections 4 and 5). The developer operates no server receiving this data and cannot access it.</p>
+<h2>3. Device permissions</h2>
+<ul>
+<li><strong>Music and video on your device</strong> (<code>READ_MEDIA_AUDIO</code>, <code>READ_MEDIA_VIDEO</code>, and on Android 14+ <code>READ_MEDIA_VISUAL_USER_SELECTED</code> if you grant access to only selected videos; Android 12 and below use <code>READ_EXTERNAL_STORAGE</code>): solely to list and play your music/video files. The app does not copy or upload these files anywhere.</li>
+<li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): to show playback controls (play/pause/skip) while the app runs in the background.</li>
+<li><strong>Media playback foreground service</strong> (<code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>): so music keeps playing with the screen off or while using other apps, including via Android Auto and the home-screen widget.</li>
+</ul>
+<h2>4. Network connection: lyrics search (optional)</h2>
+<p>The app holds the <code>INTERNET</code> permission but uses it <strong>only when you tap the &quot;Find lyrics&quot; button</strong> on the lyrics screen. It then sends the <strong>track title and artist name</strong> (from your music file&#x27;s metadata) over HTTPS to the public lyrics service <strong>LRCLIB</strong> (lrclib.net) to look up matching lyrics. Beyond those two items, the app sends no music file and no device/account identifiers (the app has no accounts). LRCLIB handles the request under its own policy; as with any internet connection, its server may log the connection&#x27;s IP address in the ordinary course of web server operation.</p>
+<p>If you never tap &quot;Find lyrics&quot;, the app makes no network connection for this purpose. Found lyrics are stored on your device only after you preview and confirm saving them.</p>
+<h2>5. Pro purchase via Google Play (Play Billing)</h2>
+<p>Pro is a one-time purchase product (<code>pro_lifetime</code>) sold through <strong>Google Play Billing</strong>. The entire payment transaction is <strong>processed by Google Play</strong>: the app <strong>never receives, sees, or stores your card or payment-method details</strong>. Google handles payment data under Google&#x27;s own privacy policy.</p>
+<p>The app only receives confirmation of a successful purchase from Google Play to unlock Pro, and stores the Pro entitlement status on your device. If you reinstall the app or switch devices, Pro is restored from the purchase history tied to your Google Play account. During the beta (rc builds), Pro features are unlocked free and no transaction takes place.</p>
+<h2>6. Data sharing</h2>
+<p>The app does not sell, rent, or share your data with third parties, other than: (a) sending the track title + artist to LRCLIB when you tap &quot;Find lyrics&quot; (section 4); (b) Pro purchase transactions processed by Google Play (section 5). The app integrates no advertising, analytics, or social SDKs.</p>
+<h2>7. Children</h2>
+<p>The app is not directed at children and collects no data from any user, including children.</p>
+<h2>8. Deleting your data</h2>
+<p>All app data lives on your device. You can delete it at any time by:</p>
+<ul>
+<li>Going to <strong>Settings → Apps → Local Player → Storage → Clear data</strong>, or</li>
+<li><strong>Uninstalling</strong> the app.</li>
+</ul>
+<p>This deletes favorites, playlists, listening history, playback positions, and saved lyrics. Your original music/video files are unaffected. A purchased Pro entitlement remains tied to your Google Play account and can be restored after reinstalling.</p>
+<h2>9. Contact</h2>
+<p>For any privacy questions, contact: <strong>bac2tien@gmail.com</strong></p>
+<h2>10. Changes to this policy</h2>
+<p>If this policy changes (for example when the app gains new features), the updated version will be posted at the same public URL with a new &quot;last updated&quot; date. Material changes to data handling will be called out in the corresponding version&#x27;s release notes.</p>
+</body></html>
